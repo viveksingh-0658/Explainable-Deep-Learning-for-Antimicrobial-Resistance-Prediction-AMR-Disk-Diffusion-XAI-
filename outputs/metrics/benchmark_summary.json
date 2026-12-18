@@ -1,0 +1,50 @@
+{
+  "classical_radial_cv": {
+    "n_valid_diam": 3598,
+    "mae_mm": 5.527,
+    "rmse_mm": 10.142,
+    "within_2mm_pct": 60.84,
+    "within_3mm_pct": 67.43,
+    "n_valid_sir": 3521,
+    "categorical_agreement_pct": 76.46,
+    "very_major_error_pct": 12.0,
+    "major_error_pct": 26.29,
+    "minor_error_pct": 3.32
+  },
+  "spatial_disc_patch_cnn": {
+    "n_valid_diam": 3598,
+    "mae_mm": 2.477,
+    "rmse_mm": 4.378,
+    "within_2mm_pct": 65.48,
+    "within_3mm_pct": 76.88,
+    "n_valid_sir": 3521,
+    "categorical_agreement_pct": 88.13,
+    "very_major_error_pct": 10.58,
+    "major_error_pct": 7.87,
+    "minor_error_pct": 3.15
+  },
+  "polar_unwrapped_cnn": {
+    "n_valid_diam": 3598,
+    "mae_mm": 2.437,
+    "rmse_mm": 4.413,
+    "within_2mm_pct": 66.37,
+    "within_3mm_pct": 77.71,
+    "n_valid_sir": 3521,
+    "categorical_agreement_pct": 88.33,
+    "very_major_error_pct": 10.21,
+    "major_error_pct": 7.63,
+    "minor_error_pct": 3.24
+  },
+  "ensemble_spatial_polar": {
+    "n_valid_diam": 3598,
+    "mae_mm": 2.387,
+    "rmse_mm": 4.299,
+    "within_2mm_pct": 67.57,
+    "within_3mm_pct": 78.1,
+    "n_valid_sir": 3521,
+    "categorical_agreement_pct": 88.58,
+    "very_major_error_pct": 10.21,
+    "major_error_pct": 7.59,
+    "minor_error_pct": 3.01
+  }
+}

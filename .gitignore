@@ -1,0 +1,27 @@
+# Python environments & caches
+.venv/
+.mplconfig/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.DS_Store
+
+# Local editor config
+.vscode/
+
+# Large binary cache (>100 MB GitHub file limit; rebuilt via train_eval.py)
+data/processed/patch_cache.npz
+
+# Submission archives & generated root documents
+/*.zip
+/*.docx
+/*.pptx
+/*.pdf
+
+# Auxiliary slide/report generation utilities
+scripts/generate_documentation.py
+scripts/generate_sem2_cs_doc.py
+scripts/generate_presentation.py
+scripts/export_presentation_pdf.py
+scripts/package_submission.py

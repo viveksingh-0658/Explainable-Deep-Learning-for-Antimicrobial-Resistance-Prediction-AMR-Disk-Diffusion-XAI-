@@ -1,0 +1,43 @@
+{
+  "species": [
+    "Acinetobacter baumannii",
+    "Citrobacter freundii",
+    "Citrobacter koseri",
+    "Enterobacter cloacae",
+    "Escherichia coli",
+    "Klebsiella aerogenes",
+    "Klebsiella oxytoca",
+    "Klebsiella pneumoniae",
+    "Morganella morganii",
+    "Proteus mirabilis",
+    "Proteus vulgaris",
+    "Pseudomonas aeruginosa",
+    "Serratia marcescens"
+  ],
+  "abx": [
+    "AK",
+    "AM10",
+    "AMC",
+    "ATM",
+    "CAZ",
+    "CIP",
+    "CN",
+    "CPD",
+    "CRO",
+    "ETP",
+    "F100",
+    "FEP",
+    "FF",
+    "FOX",
+    "IPM",
+    "LEV",
+    "MEM",
+    "MIN",
+    "PEF",
+    "SAM",
+    "SXT",
+    "TGC",
+    "TOB",
+    "TPZ"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "n_evaluated_discs": 3598,
+  "overall_xai_alignment": {
+    "mean_energy_in_zone": 0.5536,
+    "mean_energy_on_boundary": 0.2283,
+    "pointing_game_accuracy_pct": 76.88,
+    "mean_peak_to_boundary_mm": 10.196,
+    "mean_cam_zone_iou": 0.2825,
+    "mean_aux_mask_iou": 0.5615
+  },
+  "error_relationship": {
+    "accurate_le2mm_n": 2356,
+    "error_gt2mm_n": 1242,
+    "accurate_mean_boundary_energy": 0.2249,
+    "error_mean_boundary_energy": 0.2348,
+    "mannwhitney_boundary_energy_p": 0.04194212932775327,
+    "accurate_mean_aux_mask_iou": 0.5949,
+    "error_mean_aux_mask_iou": 0.4982,
+    "mannwhitney_aux_mask_iou_p": 1.0754990631409464e-43,
+    "accurate_pointing_pct": 75.68,
+    "error_pointing_pct": 79.15,
+    "sir_correct_mean_aux_iou": 0.5799,
+    "sir_mismatch_mean_aux_iou": 0.4336,
+    "spearman_abs_err_vs_boundary_energy": {
+      "rho": 0.1212,
+      "p": 3.0522423977745654e-13
+    },
+    "spearman_abs_err_vs_cam_iou": {
+      "rho": 0.1285,
+      "p": 1.0267488378325087e-14
+    },
+    "spearman_abs_err_vs_aux_mask_iou": {
+      "rho": -0.0824,
+      "p": 7.402030650986631e-07
+    },
+    "spearman_abs_err_vs_peak_dist_mm": {
+      "rho": -0.153,
+      "p": 2.670981484464777e-20
+    },
+    "spearman_abs_err_vs_pred_uncertainty": {
+      "rho": 0.3195,
+      "p": 3.4379645606788984e-86
+    }
+  }
+}

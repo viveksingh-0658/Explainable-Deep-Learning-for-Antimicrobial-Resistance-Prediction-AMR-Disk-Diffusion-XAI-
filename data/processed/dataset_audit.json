@@ -1,0 +1,84 @@
+{
+  "n_plates": 225,
+  "n_measurements": 3600,
+  "n_valid_diam": 3598,
+  "n_valid_sir": 3521,
+  "n_not_read_sir": 79,
+  "n_unique_species": 13,
+  "species_counts": {
+    "Escherichia coli": 132,
+    "Klebsiella pneumoniae": 39,
+    "Enterobacter cloacae": 13,
+    "Proteus mirabilis": 10,
+    "Klebsiella oxytoca": 6,
+    "Serratia marcescens": 6,
+    "Klebsiella aerogenes": 5,
+    "Acinetobacter baumannii": 4,
+    "Citrobacter freundii": 3,
+    "Morganella morganii": 3,
+    "Citrobacter koseri": 2,
+    "Proteus vulgaris": 1,
+    "Pseudomonas aeruginosa": 1
+  },
+  "panel_counts": {
+    "panel_entero_urine": 114,
+    "panel_entero_systemic": 106,
+    "panel_nonfermenter": 5
+  },
+  "sir_counts": {
+    "S": 2096,
+    "N. read": 79,
+    "R": 1342,
+    "I": 83
+  },
+  "n_unique_antibiotics": 24,
+  "px_per_mm_summary": {
+    "mean": 8.4414,
+    "std": 0.1869,
+    "min": 8.1629,
+    "max": 8.9
+  },
+  "lowest_disc_conf_plates": [
+    [
+      "7.15.1",
+      0.2695467472076416,
+      0.7258785963058472
+    ],
+    [
+      "7.5.1",
+      0.32697510719299316,
+      0.5625081062316895
+    ],
+    [
+      "7.24.1",
+      0.3589228093624115,
+      0.6821966171264648
+    ],
+    [
+      "4.6.1",
+      0.37297865748405457,
+      0.776945948600769
+    ],
+    [
+      "4.48.1",
+      0.3943852484226227,
+      0.7089001536369324
+    ]
+  ],
+  "known_typos_fixed": [
+    {
+      "sample_id": "4.59.1",
+      "abx_code": "MEM",
+      "raw": "365",
+      "fixed": 36.0,
+      "evidence": "4.59.1. measured.jpg shows MEM 36"
+    }
+  ],
+  "readme_discrepancies_observed": [
+    "README.md describes measurements.csv and Sample001_*.jpg naming; actual Tables/ holds Overview GPT JCM.xlsx + 225 Table *.docx files, and images use <group>.<id>.1. original/measured.jpg.",
+    "Species column in Overview GPT JCM.xlsx mixes abbreviations ('E. coli', 'K. pneumoniae', 'E. cloacae', 'Enterobacter cloacae-Komplex') with full names; canonicalized to 13 species.",
+    "4 filename spacing/dot inconsistencies ('3.17.1. measured .jpg', '4.11.1.docx', '7.17.1 original.jpg', '6.19.1') handled via canonical ID normalization.",
+    "1 minor antibiotic code typo ('TOP' -> 'TOB' in 7.5.1) normalized.",
+    "1 transcription outlier ('4.59.1 MEM = 365') verified against 4.59.1. measured.jpg ('MEM 36') and corrected to 36.0 mm."
+  ]
+}

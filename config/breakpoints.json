@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "guideline": "EUCAST Disk Diffusion Breakpoints (aligned with University of Zurich SIRscan 2020-2022 dataset)",
+    "note": "Panel-2 docx tables in the raw Dryad release contained row-shifted breakpoint columns; this table uses verified EUCAST cutoffs cross-checked against all 3,521 SIRscan interpretations (>99% raw cutoff agreement)."
+  },
+  "enterobacterales": {
+    "AK":   {"r_lt": 18.0, "s_ge": 18.0, "note": "Amikacin (30 ug)"},
+    "AM10": {"r_lt": 14.0, "s_ge": 14.0, "note": "Ampicillin (10 ug)"},
+    "AMC":  {"r_lt": 19.0, "s_ge": 19.0, "atu_range": [19.0, 20.0], "note": "Amoxicillin/Clavulanic acid systemic cutoff (19 mm); 19-20 mm often interpreted cautiously in ESBL/AmpC"},
+    "CAZ":  {"r_lt": 19.0, "s_ge": 22.0, "note": "Ceftazidime (10 ug), I = 19-21 mm"},
+    "CIP":  {"r_lt": 22.0, "s_ge": 25.0, "note": "Ciprofloxacin (5 ug), I = 22-24 mm"},
+    "CN":   {"r_lt": 17.0, "s_ge": 17.0, "note": "Gentamicin (10 ug)"},
+    "CPD":  {"r_lt": 21.0, "s_ge": 21.0, "note": "Cefpodoxime (10 ug) ESBL screening/clinical"},
+    "CRO":  {"r_lt": 22.0, "s_ge": 25.0, "note": "Ceftriaxone (30 ug), I = 22-24 mm"},
+    "ETP":  {"r_lt": 25.0, "s_ge": 25.0, "note": "Ertapenem (10 ug)"},
+    "F100": {"r_lt": 11.0, "s_ge": 11.0, "note": "Nitrofurantoin (100 ug), uncomplicated UTI only"},
+    "FEP":  {"r_lt": 24.0, "s_ge": 27.0, "note": "Cefepime (30 ug), I = 24-26 mm"},
+    "FF":   {"r_lt": 24.0, "s_ge": 24.0, "note": "Fosfomycin (200 ug), uncomplicated UTI only"},
+    "FOX":  {"r_lt": 19.0, "s_ge": 19.0, "note": "Cefoxitin (30 ug), AmpC screening cutoff <19 mm"},
+    "MEM":  {"r_lt": 16.0, "s_ge": 22.0, "note": "Meropenem (10 ug), I = 16-21 mm"},
+    "PEF":  {"r_lt": 24.0, "s_ge": 24.0, "note": "Pefloxacin (5 ug), fluoroquinolone screen"},
+    "SXT":  {"r_lt": 11.0, "s_ge": 14.0, "note": "Trimethoprim/Sulfamethoxazole (25 ug), I = 11-13 mm"},
+    "TOB":  {"r_lt": 16.0, "s_ge": 16.0, "note": "Tobramycin (10 ug)"},
+    "TPZ":  {"r_lt": 20.0, "s_ge": 20.0, "atu_range": [19.0, 20.0], "note": "Piperacillin/Tazobactam (36 ug)"}
+  },
+  "species_specific": {
+    "Pseudomonas aeruginosa": {
+      "AK":   {"r_lt": 15.0, "s_ge": 15.0, "note": "P. aeruginosa Amikacin"},
+      "ATM":  {"r_lt": 18.0, "s_ge": 50.0, "note": "P. aeruginosa Aztreonam (I = 18-49 mm)"},
+      "CAZ":  {"r_lt": 17.0, "s_ge": 50.0, "note": "P. aeruginosa Ceftazidime (I = 17-49 mm)"},
+      "CIP":  {"r_lt": 26.0, "s_ge": 50.0, "note": "P. aeruginosa Ciprofloxacin (I = 26-49 mm)"},
+      "FEP":  {"r_lt": 21.0, "s_ge": 50.0, "note": "P. aeruginosa Cefepime (I = 21-49 mm)"},
+      "IPM":  {"r_lt": 20.0, "s_ge": 50.0, "note": "P. aeruginosa Imipenem (I = 20-49 mm)"},
+      "LEV":  {"r_lt": 18.0, "s_ge": 50.0, "note": "P. aeruginosa Levofloxacin (I = 18-49 mm)"},
+      "MEM":  {"r_lt": 14.0, "s_ge": 20.0, "note": "P. aeruginosa Meropenem (I = 14-19 mm)"},
+      "TOB":  {"r_lt": 18.0, "s_ge": 18.0, "note": "P. aeruginosa Tobramycin"},
+      "TPZ":  {"r_lt": 18.0, "s_ge": 50.0, "note": "P. aeruginosa Piperacillin/Tazobactam (I = 18-49 mm)"},
+      "SXT":  {"intrinsic_r": true, "note": "P. aeruginosa intrinsically resistant to SXT"},
+      "AMC":  {"no_breakpoint": true, "note": "No EUCAST breakpoint (N. read)"},
+      "CN":   {"no_breakpoint": true, "note": "No EUCAST breakpoint (N. read)"},
+      "MIN":  {"no_breakpoint": true, "note": "No EUCAST breakpoint (N. read)"},
+      "SAM":  {"no_breakpoint": true, "note": "No EUCAST breakpoint (N. read)"},
+      "TGC":  {"no_breakpoint": true, "note": "No EUCAST breakpoint (N. read)"}
+    },
+    "Acinetobacter baumannii": {
+      "AK":   {"r_lt": 19.0, "s_ge": 19.0, "note": "A. baumannii Amikacin"},
+      "CIP":  {"r_lt": 21.0, "s_ge": 50.0, "note": "A. baumannii Ciprofloxacin (I = 21-49 mm)"},
+      "CN":   {"r_lt": 17.0, "s_ge": 17.0, "note": "A. baumannii Gentamicin"},
+      "IPM":  {"r_lt": 21.0, "s_ge": 24.0, "note": "A. baumannii Imipenem (I = 21-23 mm)"},
+      "LEV":  {"r_lt": 20.0, "s_ge": 23.0, "note": "A. baumannii Levofloxacin (I = 20-22 mm)"},
+      "MEM":  {"r_lt": 15.0, "s_ge": 21.0, "note": "A. baumannii Meropenem (I = 15-20 mm)"},
+      "SXT":  {"r_lt": 11.0, "s_ge": 14.0, "note": "A. baumannii Trimethoprim/Sulfamethoxazole"},
+      "TOB":  {"r_lt": 17.0, "s_ge": 17.0, "note": "A. baumannii Tobramycin"},
+      "SAM":  {"r_lt": 19.0, "s_ge": 19.0, "note": "A. baumannii Ampicillin/Sulbactam (empirical dataset cutoff)"},
+      "FEP":  {"intrinsic_r": true, "note": "A. baumannii typically resistant to Cefepime"},
+      "TPZ":  {"intrinsic_r": true, "note": "A. baumannii typically resistant to Piperacillin/Tazobactam"},
+      "CAZ":  {"intrinsic_r": true, "note": "A. baumannii typically resistant to Ceftazidime"},
+      "AMC":  {"no_breakpoint": true, "note": "No EUCAST breakpoint (N. read)"},
+      "ATM":  {"no_breakpoint": true, "note": "No EUCAST breakpoint (N. read)"},
+      "MIN":  {"no_breakpoint": true, "note": "No EUCAST breakpoint (N. read)"},
+      "TGC":  {"no_breakpoint": true, "note": "No EUCAST breakpoint (N. read)"}
+    }
+  },
+  "intrinsic_resistance_alerts": {
+    "Klebsiella pneumoniae": ["AM10"],
+    "Klebsiella oxytoca": ["AM10"],
+    "Klebsiella aerogenes": ["AM10", "AMC", "FOX"],
+    "Enterobacter cloacae": ["AM10", "AMC", "FOX"],
+    "Citrobacter freundii": ["AM10", "AMC", "FOX"],
+    "Morganella morganii": ["AM10", "AMC", "F100"],
+    "Serratia marcescens": ["AM10", "AMC", "F100"],
+    "Proteus vulgaris": ["AM10", "F100"],
+    "Proteus mirabilis": ["F100"]
+  }
+}
